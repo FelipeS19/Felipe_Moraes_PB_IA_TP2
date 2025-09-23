@@ -1,0 +1,1 @@
+O KNN teve um bom desempenho em separar as notícias verdadeiras e falsas, a  acurácia, precisão, recall e F1-score indicam que o modelo identificava corretamente a  maioria. Logo o modelo é eficiente e confiável para triagem automática de notícias, mais  ainda e possível deixar melhor diminuido a dimensao ou usando modelos mais avançados.
